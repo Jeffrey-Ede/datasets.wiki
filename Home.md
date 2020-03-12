@@ -49,9 +49,7 @@ Full STEM images. Most are 2048x2048. Featured in this paper.
 
 Info: 159.4 GB. 16227 images.
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/kfytRgfMLw6kzzS).
-
-Password: W4rw1ck3m!
+Download [here](https://drive.google.com/drive/folders/1Wep_DLeh0M3aEDfsdkHoF0cpZiqxo8Ac?usp=sharing).
 
 # STEM Crops
 
