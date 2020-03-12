@@ -35,11 +35,9 @@ Wavefunctions downsampled to 96x96. They are in 32-bit complex (dataset_size, 32
 * wavefunctions_restricted_n=3: Bilinearly dowsampled from wavefunctions_multiple_forth_hq with antialiasing. 11870 wavefunctions: 8002 training, 1105 validation, and 2763 test.  
 * wavefunctions_single_n=3: Bilinearly dowsampled from wavefunctions_single_hq with antialiasing. 4825 wavefunctions: 3861 training, and 964 validation.  
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/R53TarbMpDFnqWN).
+Download [here](https://zenodo.org/record/3689503#.XmnSKaj7SCo).
 
-Password: W4rw1ck3m!
-
-# Mini Electron Micrographs
+# Electron Micrographs 96x96
 
 Size 96x96 images intended for rapid development. Images are in numpy array files (.npy) that can be opened with np.load().
 
