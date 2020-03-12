@@ -23,7 +23,7 @@ Info: 81.9 GB. Wavefunctions are in 64-bit complex (320, 320) numpy array files 
 * cifs: Downloaded from the COD and used for clTEM simulations - 203.9 MB.  
 * url_lists: COD URLs cifs were downloaded from.  
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/BLmdcXYArZXsJaw)
+Download [here](https://mycloud-test.warwick.ac.uk/s/BLmdcXYArZXsJaw).
 
 Password: W4rw1ck3m!
 
@@ -35,39 +35,19 @@ Wavefunctions downsampled to 96x96. They are in 32-bit complex (dataset_size, 32
 * wavefunctions_restricted_n=3: Bilinearly dowsampled from wavefunctions_multiple_forth_hq with antialiasing. 11870 wavefunctions: 8002 training, 1105 validation, and 2763 test.  
 * wavefunctions_single_n=3: Bilinearly dowsampled from wavefunctions_single_hq with antialiasing. 4825 wavefunctions: 3861 training, and 964 validation.  
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/R53TarbMpDFnqWN)
+Download [here](https://mycloud-test.warwick.ac.uk/s/R53TarbMpDFnqWN).
 
 Password: W4rw1ck3m!
 
-# TEM 96x96
+# Mini Electron Micrographs
 
-Full TEM images downsampled to 96x96 (see the code) with antialiasing. Intended for rapid development.
+Size 96x96 images intended for rapid development. Images are in numpy array files (.npy) that can be opened with np.load().
 
-Info: 607 MB. Images are in a (17266, 96, 96, 1) numpy array file (.npy) that can be opened with np.load().
+* Full TEM images downsampled to 96x96 with antialiasing. Images are in a (17266, 96, 96, 1) numpy array file (.npy). - 607 MB.  
+* Full STEM images downsampled to 96x96 with antialiasing. Images are in a (19769, 96, 96, 1) numpy array file (.npy). - 695 MB.  
+* 96x96 crops from full STEM images. Images are in a (19769, 96, 96, 1) numpy array file (.npy). - 695 MB.
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/tGWA6H9dY3zs3GS)
-
-Password: W4rw1ck3m!
-
-# STEM 96x96
-
-Full STEM images downsampled to 96x96 (see the code) with antialiasing. Intended for rapid development.
-
-Info: 695 MB. Images are in a (19769, 96, 96, 1) numpy array file (.npy) that can be opened with np.load().
-
-Download [here](https://mycloud-test.warwick.ac.uk/s/oZnAsLmrko6keE4)
-
-Password: W4rw1ck3m!
-
-# STEM 96x96 Crops
-
-96x96 crops from full STEM images (see the code). Intended for rapid development.
-
-Info: 695 MB. Images are in a (19769, 96, 96, 1) numpy array file (.npy) that can be opened with np.load().
-
-Download [here](https://mycloud-test.warwick.ac.uk/s/zLAJ8yLtAKXPfDg)
-
-Password: W4rw1ck3m!
+Download [here](https://zenodo.org/record/3689490#.XmnRrKj7SCo).
 
 # STEM Full Images
 
@@ -75,7 +55,7 @@ Full STEM images. Most are 2048x2048. Featured in this paper.
 
 Info: 159.4 GB. 16227 images.
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/kfytRgfMLw6kzzS)
+Download [here](https://mycloud-test.warwick.ac.uk/s/kfytRgfMLw6kzzS).
 
 Password: W4rw1ck3m!
 
@@ -85,7 +65,7 @@ Non-overlapping 512x512 crops from images in the STEM full images dataset. Featu
 
 Info: 157.3 GB. 110933 training, 21259 validation and 28877 test set crops, totalling 161069 crops.
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/3dq93SPCnJ8RHkA)
+Download [here](https://mycloud-test.warwick.ac.uk/s/3dq93SPCnJ8RHkA).
 
 Password: W4rw1ck3m!
 
@@ -95,6 +75,6 @@ Full TEM images. Featured in this paper.
 
 Info: 269.8 GB. 11350 training, 2431 validation and 3486 test images, totalling 17267 images.
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/AqFN7tq2REz6GMd)
+Download [here](https://mycloud-test.warwick.ac.uk/s/AqFN7tq2REz6GMd).
 
 Password: W4rw1ck3m!
