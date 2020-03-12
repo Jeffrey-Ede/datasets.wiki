@@ -1,10 +1,10 @@
 # Overview
 
-University of Warwick machine learning datasets are available via a publicly accessible server. This server is in a pre-production test phase so dataset links will change in the future and may become temporarily unavailable.
+Electron microscopy datasets are available from a combination of Zenodo and Google Drive storage. They're also available from a publicly accessible University of Warwick dataserver [here](https://warwick.ac.uk/fac/sci/physics/research/condensedmatt/microscopy/research/machinelearning/). However, the dataserver is in a pre-production test phase so dataset links will change in the future and may become temporarily unavailable.
 
 TEM and STEM Images/Crops datasets were collected by hundreds of Warwick scientists working on dozens of projects and therefore have a diverse constitution. All datasets can be downloaded by following the download link, entering the password and clicking the "Download all files" button located at the top-right of the download page.
 
-A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction.
+A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. If we change the physical location data, links will be changed to limit the effect on users.
 
 # Exit Wavefunctions
 
