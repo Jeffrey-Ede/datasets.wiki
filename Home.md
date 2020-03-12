@@ -8,7 +8,7 @@ A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details an
 
 # Exit Wavefunctions
 
-Multiple datasets containing 98340 wavefunctions simulated with clTEM. In addition, there are 1000 experimental focal series. Wavefunctions are in 64-bit complex (320, 320) numpy array files (.npy) that can be opened with np.load(). Focal series images are in TIFF format. Datasets include:
+Multiple datasets containing 98340 wavefunctions simulated with [clTEM](https://github.com/JJPPeters/clTEM). In addition, there are 1000 experimental focal series. Wavefunctions are in 64-bit complex (320, 320) numpy array files (.npy) that can be opened with [np.load()](https://docs.scipy.org/doc/numpy/reference/generated/numpy.load.html). Focal series images are in TIFF format. Datasets include:
 
 * wavefunctions_partitioned_multiple_hq: n=3, multiple materials - 27.8 GB.  
 * wavefunctions_multiple_unseen_train_hq: n=3, multiple materials, materials in training set - 1.2 GB.  
@@ -27,7 +27,7 @@ Password: W4rw1ck3m!
 
 # Exit Wavefunctions 96x96
 
-Wavefunctions downsampled to 96x96. They are in 32-bit complex (dataset_size, 320, 320, 2) numpy array files (.npy) that can be opened with np.load(). Python index [...,0] is the real part, and [...,1] is the imaginary part. Training, validation, and test sets are concatenated along the batch axis (training data at low indices).
+Wavefunctions downsampled to 96x96. They are in 32-bit complex (dataset_size, 320, 320, 2) numpy array files (.npy) that can be opened with [np.load()](https://docs.scipy.org/doc/numpy/reference/generated/numpy.load.html). Python index [...,0] is the real part, and [...,1] is the imaginary part. Training, validation, and test sets are concatenated along the batch axis (training data at low indices).
 
 * wavefunctions_n=3: Bilinearly dowsampled from wavefunctions_multiple_hq with antialiasing. 36324 wavefunctions: 24530 training, 3399 validation, and 8395 test.  
 * wavefunctions_restricted_n=3: Bilinearly dowsampled from wavefunctions_multiple_forth_hq with antialiasing. 11870 wavefunctions: 8002 training, 1105 validation, and 2763 test.  
@@ -37,7 +37,7 @@ Download [here](https://zenodo.org/record/3689503#.XmnSKaj7SCo).
 
 # Electron Micrographs 96x96
 
-Size 96x96 images intended for rapid development. Images are in numpy array files (.npy) that can be opened with np.load().
+Size 96x96 images intended for rapid development. Images are in numpy array files (.npy) that can be opened with [np.load()](https://docs.scipy.org/doc/numpy/reference/generated/numpy.load.html).
 
 * Full TEM images downsampled to 96x96 with antialiasing. Images are in a (17266, 96, 96, 1) numpy array file (.npy). - 607 MB.  
 * Full STEM images downsampled to 96x96 with antialiasing. Images are in a (19769, 96, 96, 1) numpy array file (.npy). - 695 MB.  
