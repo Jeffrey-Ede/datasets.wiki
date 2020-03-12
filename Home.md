@@ -27,9 +27,9 @@ Download [here](https://drive.google.com/drive/folders/1X8HHxu3O-PLNdUE0ZJf-epx_
 
 Wavefunctions downsampled to 96x96. They are in 32-bit complex (dataset_size, 320, 320, 2) numpy array files (.npy) that can be opened with [np.load()](https://docs.scipy.org/doc/numpy/reference/generated/numpy.load.html). Python index [...,0] is the real part, and [...,1] is the imaginary part. Training, validation, and test sets are concatenated along the batch axis (training data at low indices).
 
-* wavefunctions_n=3: Bilinearly dowsampled from wavefunctions_multiple_hq with antialiasing. 36324 wavefunctions: 24530 training, 3399 validation, and 8395 test.  
-* wavefunctions_restricted_n=3: Bilinearly dowsampled from wavefunctions_multiple_forth_hq with antialiasing. 11870 wavefunctions: 8002 training, 1105 validation, and 2763 test.  
-* wavefunctions_single_n=3: Bilinearly dowsampled from wavefunctions_single_hq with antialiasing. 4825 wavefunctions: 3861 training, and 964 validation.  
+* wavefunctions_n=3: Bilinearly dowsampled from wavefunctions_multiple_hq with antialiasing. 36324 wavefunctions: 24530 training, 3399 validation, and 8395 test.  - 2.62 GB.  
+* wavefunctions_restricted_n=3: Bilinearly dowsampled from wavefunctions_multiple_forth_hq with antialiasing. 11870 wavefunctions: 8002 training, 1105 validation, and 2763 test. - 855 MB.  
+* wavefunctions_single_n=3: Bilinearly dowsampled from wavefunctions_single_hq with antialiasing. 4825 wavefunctions: 3861 training, and 964 validation. -  347 MB.
 
 Download [here](https://zenodo.org/record/3689503#.XmnSKaj7SCo).
 
