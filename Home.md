@@ -4,7 +4,7 @@ Electron microscopy datasets are available from a combination of Zenodo and Goog
 
 TEM and STEM Images/Crops datasets were collected by hundreds of Warwick scientists working on dozens of projects and therefore have a diverse constitution. All datasets can be downloaded by following the download link, entering the password and clicking the "Download all files" button located at the top-right of the download page.
 
-A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. Datasets are provided via links so we can change the physical locations of data without affecting on users.
+A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. 
 
 # Exit Wavefunctions
 
