@@ -1,6 +1,6 @@
 # Overview
 
-Electron microscopy datasets are available from a combination of Zenodo and Google Drive storage. They're also available from a publicly accessible University of Warwick dataserver [here](https://warwick.ac.uk/fac/sci/physics/research/condensedmatt/microscopy/research/machinelearning/). However, the dataserver is in a pre-production test phase so dataset links will change in the future and may become temporarily unavailable.
+Electron microscopy datasets are available from a combination of Zenodo and Google Drive storage. They're also available from a publicly accessible University of Warwick dataserver [here](https://warwick.ac.uk/fac/sci/physics/research/condensedmatt/microscopy/research/machinelearning/). However, that dataserver is in a pre-production test phase so dataset links will change in the future and may become temporarily unavailable.
 
 TEM and STEM Images/Crops datasets were collected by hundreds of Warwick scientists working on dozens of projects and therefore have a diverse constitution. Wavefunctions are for atom columns.
 
