@@ -4,7 +4,7 @@ Electron microscopy datasets are available from a combination of Zenodo and Goog
 
 TEM and STEM Images/Crops datasets were collected by hundreds of Warwick scientists working on dozens of projects and therefore have a diverse constitution. All datasets can be downloaded by following the download link, entering the password and clicking the "Download all files" button located at the top-right of the download page.
 
-A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. 
+A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. Most datasets are large (100+ GB) so downloads may take a couple of hours or more depending on your internet connection.
 
 # Exit Wavefunctions
 
@@ -21,9 +21,7 @@ Multiple datasets containing 98340 wavefunctions simulated with [clTEM](https://
 * cifs: Downloaded from the COD and used for clTEM simulations - 203.9 MB.  
 * url_lists: COD URLs cifs were downloaded from.  
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/BLmdcXYArZXsJaw).
-
-Password: W4rw1ck3m!
+Download [here](https://drive.google.com/drive/folders/1X8HHxu3O-PLNdUE0ZJf-epx_AhTmPDgA?usp=sharing).
 
 # Exit Wavefunctions 96x96
 
