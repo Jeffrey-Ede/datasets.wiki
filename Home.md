@@ -8,9 +8,7 @@ A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details an
 
 # Exit Wavefunctions
 
-Multiple datasets containing 98340 wavefunctions simulated with clTEM. In addition, there are 1000 experimental focal series.
-
-Info: 81.9 GB. Wavefunctions are in 64-bit complex (320, 320) numpy array files (.npy) that can be opened with np.load(). Focal series images are in TIFF format. Subdirectories can be downloaded together or individually, and include
+Multiple datasets containing 98340 wavefunctions simulated with clTEM. In addition, there are 1000 experimental focal series. Wavefunctions are in 64-bit complex (320, 320) numpy array files (.npy) that can be opened with np.load(). Focal series images are in TIFF format. Datasets include:
 
 * wavefunctions_partitioned_multiple_hq: n=3, multiple materials - 27.8 GB.  
 * wavefunctions_multiple_unseen_train_hq: n=3, multiple materials, materials in training set - 1.2 GB.  
