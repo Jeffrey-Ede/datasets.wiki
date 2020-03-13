@@ -57,9 +57,7 @@ Non-overlapping 512x512 crops from images in the STEM full images dataset. Featu
 
 Info: 157.3 GB. 110933 training, 21259 validation and 28877 test set crops, totalling 161069 crops.
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/3dq93SPCnJ8RHkA).
-
-Password: W4rw1ck3m!
+Download [here](https://drive.google.com/drive/folders/1EokThbHBWZq2i6yS5g9heokMRLnSEa2E?usp=sharing).
 
 # TEM Full Images
 
@@ -67,6 +65,4 @@ Full TEM images. Featured in this paper.
 
 Info: 269.8 GB. 11350 training, 2431 validation and 3486 test images, totalling 17267 images.
 
-Download [here](https://mycloud-test.warwick.ac.uk/s/AqFN7tq2REz6GMd).
-
-Password: W4rw1ck3m!
+Download [here](https://drive.google.com/drive/folders/1ZJOq2Rz8eqSb0J3HVALdoJ85EcEo31MR?usp=sharing).
