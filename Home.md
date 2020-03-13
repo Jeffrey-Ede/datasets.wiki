@@ -8,7 +8,9 @@ A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details an
 
 # Exit Wavefunctions
 
-Multiple datasets containing 98340 wavefunctions simulated with [clTEM](https://github.com/JJPPeters/clTEM). In addition, there are 1000 experimental focal series. Wavefunctions are in 64-bit complex (320, 320) numpy array files (.npy) that can be opened with [np.load()](https://docs.scipy.org/doc/numpy/reference/generated/numpy.load.html). Focal series images are in TIFF format. Datasets include:
+Multiple datasets containing 98340 wavefunctions simulated with [clTEM](https://github.com/JJPPeters/clTEM). In addition, there are 1000 experimental focal series. Wavefunctions are in 64-bit complex (320, 320) numpy array files (.npy) that can be opened with [np.load()](https://docs.scipy.org/doc/numpy/reference/generated/numpy.load.html). Focal series images are in TIFF format. Featured in [this preprint](https://arxiv.org/abs/2001.10938).
+
+Datasets include:
 
 * wavefunctions_partitioned_multiple_hq: n=3, multiple materials - 27.8 GB.  
 * wavefunctions_multiple_unseen_train_hq: n=3, multiple materials, materials in training set - 1.2 GB.  
@@ -53,7 +55,7 @@ Download [here](https://drive.google.com/drive/folders/1Wep_DLeh0M3aEDfsdkHoF0cp
 
 # STEM Crops
 
-Non-overlapping 512x512 crops from images in the STEM full images dataset. Featured in this paper.
+Non-overlapping 512x512 crops from images in the STEM full images dataset. Featured in [this preprint](https://arxiv.org/abs/1905.13667).
 
 Info: 157.3 GB. 110933 training, 21259 validation and 28877 test set crops, totalling 161069 crops.
 
@@ -61,7 +63,7 @@ Download [here](https://drive.google.com/drive/folders/1EokThbHBWZq2i6yS5g9heokM
 
 # TEM Full Images
 
-Full TEM images. Featured in this paper.
+Full TEM images. Featured in [this paper](https://doi.org/10.1016/j.ultramic.2019.03.017).
 
 Info: 269.8 GB. 11350 training, 2431 validation and 3486 test images, totalling 17267 images.
 
