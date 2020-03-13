@@ -47,7 +47,7 @@ Download [here](https://zenodo.org/record/3689490#.XmnRrKj7SCo).
 
 # STEM Full Images
 
-Full STEM images. Most are 2048x2048. Featured in this paper.
+Full STEM images in a variety of shapes.
 
 Info: 159.4 GB. 16227 images.
 
