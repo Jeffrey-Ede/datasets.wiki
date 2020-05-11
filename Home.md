@@ -12,16 +12,16 @@ Multiple datasets containing 98340 wavefunctions simulated with [clTEM](https://
 
 Datasets include:
 
-* wavefunctions_partitioned_multiple_hq: n=3, multiple materials - 27.8 GB.  
-* wavefunctions_multiple_unseen_train_hq: n=3, multiple materials, materials in training set - 1.2 GB.  
-* wavefunctions_single_hq: n=3, single material - 3.7 GB.   
-* wavefunctions_multiple_forth_hq: n=3, multiple materials, simulation hyperparameter ranges reduced by a factor close to 1/4 - 9.1 GB.  
-* wavefunctions: n=1, multiple materials. See dataset_info.txt for partitioning into training, validation and test sets. - 28.6 GB.  
-* unseen_train: n=1, multiple materials, materials in training set - 1.1 GB.  
-* wavefunctions_single: n=1, single material - 3.7 GB.  
-* experimental_focal_series: 1000 experimental focal series. Series have a quadratically increasing defocus sequence; however, they are at different spatial scales - 13.7 GB.  
-* cifs: Downloaded from the COD and used for clTEM simulations - 203.9 MB.  
-* url_lists: COD URLs cifs were downloaded from.  
+* Wavefunctions (wavefunctions_partitioned_multiple_hq): n=3, multiple materials - 27.8 GB.  
+* Wavefunctions Unseen Training (wavefunctions_multiple_unseen_train_hq): n=3, multiple materials, materials in training set - 1.2 GB.  
+* Wavefunctions Single (wavefunctions_single_hq): n=3, single material - 3.7 GB.   
+* Wavefunctions Restricted (wavefunctions_multiple_forth_hq): n=3, multiple materials, simulation hyperparameter ranges reduced by a factor close to 1/4 - 9.1 GB.  
+* Wavefunctions n=1 (wavefunctions): n=1, multiple materials. See dataset_info.txt for partitioning into training, validation and test sets. - 28.6 GB.  
+* Wavefunctions n=1 Unseen Training (unseen_train): n=1, multiple materials, materials in training set - 1.1 GB.  
+* Wavefunctions n=1 Single (wavefunctions_single): n=1, single material - 3.7 GB.  
+* Experimental Focal Series (experimental_focal_series): 1000 experimental focal series. Series have a quadratically increasing defocus sequence; however, they are at different spatial scales - 13.7 GB.  
+* CIFs (cifs): Downloaded from the COD and used for clTEM simulations - 203.9 MB.  
+* ULRs (url_lists): COD URLs cifs were downloaded from.  
 
 Download [here](https://drive.google.com/drive/folders/1X8HHxu3O-PLNdUE0ZJf-epx_AhTmPDgA?usp=sharing).
 
@@ -29,9 +29,9 @@ Download [here](https://drive.google.com/drive/folders/1X8HHxu3O-PLNdUE0ZJf-epx_
 
 Wavefunctions downsampled to 96x96. They are in 32-bit complex (dataset_size, 320, 320, 2) numpy array files (.npy) that can be opened with [np.load()](https://docs.scipy.org/doc/numpy/reference/generated/numpy.load.html). Python index [...,0] is the real part, and [...,1] is the imaginary part. Training, validation, and test sets are concatenated along the batch axis (training data at low indices).
 
-* wavefunctions_n=3: Bilinearly dowsampled from wavefunctions_multiple_hq with antialiasing. 36324 wavefunctions: 24530 training, 3399 validation, and 8395 test.  - 2.62 GB.  
-* wavefunctions_restricted_n=3: Bilinearly dowsampled from wavefunctions_multiple_forth_hq with antialiasing. 11870 wavefunctions: 8002 training, 1105 validation, and 2763 test. - 855 MB.  
-* wavefunctions_single_n=3: Bilinearly dowsampled from wavefunctions_single_hq with antialiasing. 4825 wavefunctions: 3861 training, and 964 validation. -  347 MB.
+* Wavefunctions 96x96 (wavefunctions_n=3): Bilinearly dowsampled from wavefunctions_multiple_hq with antialiasing. 36324 wavefunctions: 24530 training, 3399 validation, and 8395 test.  - 2.62 GB.  
+* Wavefunctions 96x96 Restricted (wavefunctions_restricted_n=3): Bilinearly dowsampled from wavefunctions_multiple_forth_hq with antialiasing. 11870 wavefunctions: 8002 training, 1105 validation, and 2763 test. - 855 MB.  
+* Wavefunctions 96x96 Single (wavefunctions_single_n=3): Bilinearly dowsampled from wavefunctions_single_hq with antialiasing. 4825 wavefunctions: 3861 training, and 964 validation. -  347 MB.
 
 Download [here](https://zenodo.org/record/3689503#.XmnSKaj7SCo).
 
