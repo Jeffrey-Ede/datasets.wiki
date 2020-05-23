@@ -6,7 +6,7 @@ TEM and STEM Images/Crops datasets were collected by dozens of Warwick scientist
 
 A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. Most datasets are large (100+ GB) so downloads may take a couple of hours or more depending on your internet connection.
 
-If there is a high volume of downloads by other users, you may get an error saying "download quota exceeded for this file, so you can't download it at this time". To avoid this, make sure you are signed in to Google Drive. Alternatively, download from the Warwick dataserver.
+If there is a high volume of downloads by other users, you may get an error saying "download quota exceeded for this file, so you can't download it at this time". To avoid this, make sure you are signed in to Google Drive. Alternatively, download from the Warwick dataserver. 
 
 # Exit Wavefunctions
 
@@ -70,3 +70,7 @@ Full TEM images. Featured in [this paper](https://doi.org/10.1016/j.ultramic.201
 Info: 269.8 GB. 11350 training, 2431 validation and 3486 test images, totalling 17267 images.
 
 Download [here](https://drive.google.com/drive/folders/1ZJOq2Rz8eqSb0J3HVALdoJ85EcEo31MR?usp=sharing).
+
+# Contact
+
+Jeffrey Ede: j.m.ede@warwick.ac.uk
