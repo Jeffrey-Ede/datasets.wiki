@@ -44,7 +44,7 @@ Size 96x96 images intended for rapid development. Images are in numpy array file
 * Full STEM images downsampled to 96x96 with antialiasing. Images are in a (19769, 96, 96, 1) numpy array file (.npy). - 695 MB.  
 * 96x96 crops from full STEM images. Images are in a (19769, 96, 96, 1) numpy array file (.npy). - 695 MB.
 
-Download [link 1](https://zenodo.org/record/3689490#.XmnRrKj7SCo).
+Download [link 1](https://zenodo.org/record/3689490#.XmnRrKj7SCo)
 
 # STEM Full Images
 
