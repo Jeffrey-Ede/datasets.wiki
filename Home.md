@@ -4,7 +4,7 @@ Electron microscopy datasets are available from a combination of Zenodo and Goog
 
 TEM and STEM Images/Crops datasets were collected by dozens of Warwick scientists working on hundreds of projects and therefore have a diverse constitution. Wavefunctions are for atom columns.
 
-A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. Most datasets are large (100+ GB) so downloads may take a couple of hours or more depending on your internet connection. Note that if a high volume of other users have recently downloaded a dataset, you might get an error message saying "download quota exceeded for this file so you can't download at this time". To avoid this, either sign in to Google Drive mirror 1 or use mirror 2.
+A [preprint](https://arxiv.org/abs/2003.01113)|paper provides dataset details and visualizations. Datasets are in the public domain and can be used without restriction. Most datasets are large (100+ GB) so downloads may take a couple of hours or more depending on your internet connection. In addition, if a high volume of users have recently downloaded a dataset, you might get an error saying "download quota exceeded for this file so you can't download at this time". To avoid this, either sign in to Google Drive or use mirror 2.
 
 # Exit Wavefunctions
 
